@@ -1,0 +1,796 @@
+[
+    {
+        "customer_id": "C011",
+        "symbolic_evidence": {
+            "scenario_type": "Inquiry",
+            "tone": "Frustrated",
+            "loyalty_level": "Medium",
+            "competitor_threat": "Yes",
+            "satisfaction_level": "Low",
+            "churn_risk": "High"
+        },
+        "bayesian_output": {
+            "predicted_action": "offer discount",
+            "confidence": 0.998,
+            "probabilities": {
+                "no action": 0.00037693177534866185,
+                "offer discount": 0.9977384093479079,
+                "plan downgrade": 0.00037693177534866185,
+                "plan upgrade": 0.00037693177534866185,
+                "proactive check": 0.00037693177534866185,
+                "send apology": 0.00037693177534866185,
+                "technician visit": 0.00037693177534866185
+            }
+        },
+        "reasoning_source": "bayesian",
+        "personalised_action": {
+            "personalised_action": "Send an email offering a 20% discount on the monthly fee for the next 6 months to improve customer satisfaction and loyalty.",
+            "reasoning_steps": "1. The customer has expressed frustration and low satisfaction related to service issues, indicating a need to improve their experience. 2. Offering a discount can mitigate their frustration and encourage them to stay despite considering competitors. 3. Previous interactions have shown high churn risk, making it essential to provide a financial incentive to retain this customer."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C011",
+                "region_major": "East Midlands",
+                "region_local": "Highfields",
+                "plan": "Fiber 150",
+                "monthly_fee": 49,
+                "datetime": "2025-09-25T10:10:00",
+                "description": "Asked if compensation available.",
+                "contact_channel_in": "email",
+                "contact_channel_out": "email",
+                "resolution_action": "Offered \u00a310 credit",
+                "resolution_status": "partial",
+                "retention_action_label": "Offer Discount",
+                "scenario_type": "Inquiry",
+                "tone": "Frustrated",
+                "loyalty_level": "Medium",
+                "competitor_threat": "Yes",
+                "satisfaction_level": "Low",
+                "churn_risk": "High"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C011",
+                    "region_major": "East Midlands",
+                    "region_local": "Highfields",
+                    "plan": "Fiber 150",
+                    "monthly_fee": 49,
+                    "datetime": "2025-09-12T18:30:00",
+                    "description": "Evening speed drops reported.",
+                    "contact_channel_in": "chat",
+                    "contact_channel_out": "technician_visit",
+                    "resolution_action": "Scheduled line test",
+                    "resolution_status": "partial",
+                    "retention_action_label": "Proactive Check",
+                    "scenario_type": "Technical issue report",
+                    "tone": "Frustrated",
+                    "loyalty_level": "Low",
+                    "competitor_threat": "Yes",
+                    "satisfaction_level": "Low",
+                    "churn_risk": "High"
+                },
+                {
+                    "customer_id": "C011",
+                    "region_major": "East Midlands",
+                    "region_local": "Highfields",
+                    "plan": "Fiber 150",
+                    "monthly_fee": 49,
+                    "datetime": "2025-09-18T19:20:00",
+                    "description": "Followed up about unresolved speed issue.",
+                    "contact_channel_in": "phone",
+                    "contact_channel_out": "phone",
+                    "resolution_action": "Expedited engineer slot",
+                    "resolution_status": "pending",
+                    "retention_action_label": "Technician Visit",
+                    "scenario_type": "Technical issue report",
+                    "tone": "Frustrated",
+                    "loyalty_level": "Medium",
+                    "competitor_threat": "Yes",
+                    "satisfaction_level": "Low",
+                    "churn_risk": "High"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "C012",
+        "symbolic_evidence": {
+            "scenario_type": "Inquiry",
+            "tone": "Neutral",
+            "loyalty_level": "Medium",
+            "competitor_threat": "No",
+            "satisfaction_level": "Medium",
+            "churn_risk": "Medium"
+        },
+        "bayesian_output": {
+            "predicted_action": "no action",
+            "confidence": 0.998,
+            "probabilities": {
+                "no action": 0.9977384093479079,
+                "offer discount": 0.00037693177534866185,
+                "plan downgrade": 0.00037693177534866185,
+                "plan upgrade": 0.00037693177534866185,
+                "proactive check": 0.00037693177534866185,
+                "send apology": 0.00037693177534866185,
+                "technician visit": 0.00037693177534866185
+            }
+        },
+        "reasoning_source": "bayesian",
+        "personalised_action": {
+            "personalised_action": "No action required, just monitor.",
+            "reasoning_steps": "1. The customer's inquiry about a higher plan indicates interest in upgraded services but not a current dissatisfaction strong enough to warrant immediate action. 2. Medium churn risk and satisfaction suggest that they are not at a critical point; hence, proactive offers may not be necessary at this moment. 3. In light of past issues being resolved (router instability), maintaining a watchful approach allows us to respond if their situation changes."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C012",
+                "region_major": "South East England",
+                "region_local": "Jericho",
+                "plan": "Fiber 200",
+                "monthly_fee": 52,
+                "datetime": "2025-09-22T09:45:00",
+                "description": "Inquired about pricing for higher plan.",
+                "contact_channel_in": "email",
+                "contact_channel_out": "email",
+                "resolution_action": "Offered upgrade promo",
+                "resolution_status": "resolved",
+                "retention_action_label": "Plan Upgrade",
+                "scenario_type": "Inquiry",
+                "tone": "Neutral",
+                "loyalty_level": "Medium",
+                "competitor_threat": "No",
+                "satisfaction_level": "Medium",
+                "churn_risk": "Medium"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C012",
+                    "region_major": "South East England",
+                    "region_local": "Jericho",
+                    "plan": "Fiber 200",
+                    "monthly_fee": 52,
+                    "datetime": "2025-09-10T20:15:00",
+                    "description": "Router instability noted.",
+                    "contact_channel_in": "phone",
+                    "contact_channel_out": "technician_visit",
+                    "resolution_action": "Replaced router",
+                    "resolution_status": "resolved",
+                    "retention_action_label": "Technician Visit",
+                    "scenario_type": "Technical issue report",
+                    "tone": "Neutral",
+                    "loyalty_level": "Low",
+                    "competitor_threat": "No",
+                    "satisfaction_level": "Medium",
+                    "churn_risk": "Medium"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "C013",
+        "symbolic_evidence": {
+            "scenario_type": "Pricing concern",
+            "tone": "Neutral",
+            "loyalty_level": "Medium",
+            "competitor_threat": "Yes",
+            "satisfaction_level": "Medium",
+            "churn_risk": "Medium"
+        },
+        "bayesian_output": {
+            "predicted_action": "offer discount",
+            "confidence": 0.666,
+            "probabilities": {
+                "no action": 0.0001258653241032096,
+                "offer discount": 0.6662051604782883,
+                "plan downgrade": 0.3331655129011957,
+                "plan upgrade": 0.0001258653241032096,
+                "proactive check": 0.0001258653241032096,
+                "send apology": 0.0001258653241032096,
+                "technician visit": 0.0001258653241032096
+            }
+        },
+        "reasoning_source": "llm",
+        "personalised_action": {
+            "action_category": "offer discount",
+            "personalised_action": "Extend the 10% discount for an additional 3 months to further reduce the customer's monthly fee, while also engaging them in a satisfaction survey to ascertain their experience and potential concerns.",
+            "reasoning_steps": "The customer has raised pricing concerns and expressed interest in competitor pricing, indicating a risk of churn. Offering a discounted rate can help retain them while demonstrating value. Furthermore, following up with a satisfaction survey allows us to gauge their feelings about the service and address any further issues proactively."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C013",
+                "region_major": "Yorkshire and the Humber",
+                "region_local": "Heworth",
+                "plan": "Fiber 300",
+                "monthly_fee": 62,
+                "datetime": "2025-09-20T15:30:00",
+                "description": "Asked about competitor pricing.",
+                "contact_channel_in": "chat",
+                "contact_channel_out": "phone",
+                "resolution_action": "Offered 3-month 10% discount",
+                "resolution_status": "partial",
+                "retention_action_label": "Offer Discount",
+                "scenario_type": "Pricing concern",
+                "tone": "Neutral",
+                "loyalty_level": "Medium",
+                "competitor_threat": "Yes",
+                "satisfaction_level": "Medium",
+                "churn_risk": "Medium"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C013",
+                    "region_major": "Yorkshire and the Humber",
+                    "region_local": "Heworth",
+                    "plan": "Fiber 300",
+                    "monthly_fee": 62,
+                    "datetime": "2025-09-11T09:45:00",
+                    "description": "Billing confusion with add-ons.",
+                    "contact_channel_in": "email",
+                    "contact_channel_out": "email",
+                    "resolution_action": "Issued credit and clarified charges",
+                    "resolution_status": "resolved",
+                    "retention_action_label": "Offer Discount",
+                    "scenario_type": "Pricing concern",
+                    "tone": "Neutral",
+                    "loyalty_level": "Medium",
+                    "competitor_threat": "No",
+                    "satisfaction_level": "Medium",
+                    "churn_risk": "Medium"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "C014",
+        "symbolic_evidence": {
+            "scenario_type": "Inquiry",
+            "tone": "Frustrated",
+            "loyalty_level": "Medium",
+            "competitor_threat": "Yes",
+            "satisfaction_level": "Low",
+            "churn_risk": "High"
+        },
+        "bayesian_output": {
+            "predicted_action": "offer discount",
+            "confidence": 0.999,
+            "probabilities": {
+                "no action": 0.0001887148518588412,
+                "offer discount": 0.9988677108888466,
+                "plan downgrade": 0.0001887148518588412,
+                "plan upgrade": 0.0001887148518588412,
+                "proactive check": 0.0001887148518588412,
+                "send apology": 0.0001887148518588412,
+                "technician visit": 0.0001887148518588412
+            }
+        },
+        "reasoning_source": "bayesian",
+        "personalised_action": {
+            "personalised_action": "Offer a 20% discount for the next 3 months via email, and follow up to ensure understanding and acceptance of the offer.",
+            "reasoning_steps": "1. The customer has expressed frustration and a low satisfaction level, indicating a need for immediate corrective action. \n2. The offers of discounts directly address their current dissatisfaction and churn risk, encouraging retention. \n3. Following up is essential to confirm the customer's acceptance and to reinforce commitment to resolving their issues."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C014",
+                "region_major": "London",
+                "region_local": "Kemptown",
+                "plan": "Basic 50",
+                "monthly_fee": 34,
+                "datetime": "2025-09-25T10:10:00",
+                "description": "Asked if compensation available.",
+                "contact_channel_in": "email",
+                "contact_channel_out": "email",
+                "resolution_action": "Offered \u00a310 credit",
+                "resolution_status": "partial",
+                "retention_action_label": "Offer Discount",
+                "scenario_type": "Inquiry",
+                "tone": "Frustrated",
+                "loyalty_level": "Medium",
+                "competitor_threat": "Yes",
+                "satisfaction_level": "Low",
+                "churn_risk": "High"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C014",
+                    "region_major": "London",
+                    "region_local": "Kemptown",
+                    "plan": "Basic 50",
+                    "monthly_fee": 34,
+                    "datetime": "2025-09-12T18:30:00",
+                    "description": "Evening speed drops reported.",
+                    "contact_channel_in": "chat",
+                    "contact_channel_out": "technician_visit",
+                    "resolution_action": "Scheduled line test",
+                    "resolution_status": "partial",
+                    "retention_action_label": "Proactive Check",
+                    "scenario_type": "Technical issue report",
+                    "tone": "Frustrated",
+                    "loyalty_level": "Low",
+                    "competitor_threat": "Yes",
+                    "satisfaction_level": "Low",
+                    "churn_risk": "High"
+                },
+                {
+                    "customer_id": "C014",
+                    "region_major": "London",
+                    "region_local": "Kemptown",
+                    "plan": "Basic 50",
+                    "monthly_fee": 34,
+                    "datetime": "2025-09-18T19:20:00",
+                    "description": "Followed up about unresolved speed issue.",
+                    "contact_channel_in": "phone",
+                    "contact_channel_out": "phone",
+                    "resolution_action": "Expedited engineer slot",
+                    "resolution_status": "pending",
+                    "retention_action_label": "Technician Visit",
+                    "scenario_type": "Technical issue report",
+                    "tone": "Frustrated",
+                    "loyalty_level": "Medium",
+                    "competitor_threat": "Yes",
+                    "satisfaction_level": "Low",
+                    "churn_risk": "High"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "C015",
+        "symbolic_evidence": {
+            "scenario_type": "Inquiry",
+            "tone": "Neutral",
+            "loyalty_level": "High",
+            "competitor_threat": "No",
+            "satisfaction_level": "Medium",
+            "churn_risk": "Medium"
+        },
+        "bayesian_output": {
+            "predicted_action": "offer discount",
+            "confidence": 0.998,
+            "probabilities": {
+                "no action": 0.00037693177534866185,
+                "offer discount": 0.9977384093479079,
+                "plan downgrade": 0.00037693177534866185,
+                "plan upgrade": 0.00037693177534866185,
+                "proactive check": 0.00037693177534866185,
+                "send apology": 0.00037693177534866185,
+                "technician visit": 0.00037693177534866185
+            }
+        },
+        "reasoning_source": "bayesian",
+        "personalised_action": {
+            "personalised_action": "Send an email offering a 10% discount on the monthly fee for the next 6 months.",
+            "reasoning_steps": "1. The customer has shown a medium satisfaction level and medium churn risk, indicating they may be price-sensitive. 2. Offering a discount could increase their satisfaction and loyalty, especially after a recent inquiry about a higher plan. 3. Email is a direct channel the customer is already using for communication, ensuring they receive the offer promptly."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C015",
+                "region_major": "North West England",
+                "region_local": "Caversham",
+                "plan": "Fiber 100",
+                "monthly_fee": 46,
+                "datetime": "2025-09-22T09:45:00",
+                "description": "Inquired about pricing for higher plan.",
+                "contact_channel_in": "email",
+                "contact_channel_out": "email",
+                "resolution_action": "Offered upgrade promo",
+                "resolution_status": "resolved",
+                "retention_action_label": "Plan Upgrade",
+                "scenario_type": "Inquiry",
+                "tone": "Neutral",
+                "loyalty_level": "High",
+                "competitor_threat": "No",
+                "satisfaction_level": "Medium",
+                "churn_risk": "Medium"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C015",
+                    "region_major": "North West England",
+                    "region_local": "Caversham",
+                    "plan": "Fiber 100",
+                    "monthly_fee": 46,
+                    "datetime": "2025-09-10T20:15:00",
+                    "description": "Router instability noted.",
+                    "contact_channel_in": "phone",
+                    "contact_channel_out": "technician_visit",
+                    "resolution_action": "Replaced router",
+                    "resolution_status": "resolved",
+                    "retention_action_label": "Technician Visit",
+                    "scenario_type": "Technical issue report",
+                    "tone": "Neutral",
+                    "loyalty_level": "Low",
+                    "competitor_threat": "No",
+                    "satisfaction_level": "Medium",
+                    "churn_risk": "Medium"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "C016",
+        "symbolic_evidence": {
+            "scenario_type": "Pricing concern",
+            "tone": "Neutral",
+            "loyalty_level": "Medium",
+            "competitor_threat": "Yes",
+            "satisfaction_level": "Medium",
+            "churn_risk": "Medium"
+        },
+        "bayesian_output": {
+            "predicted_action": "offer discount",
+            "confidence": 0.75,
+            "probabilities": {
+                "no action": 9.441979038806535e-05,
+                "offer discount": 0.7495987158908508,
+                "plan downgrade": 0.24992918515720897,
+                "plan upgrade": 9.441979038806535e-05,
+                "proactive check": 9.441979038806535e-05,
+                "send apology": 9.441979038806535e-05,
+                "technician visit": 9.441979038806535e-05
+            }
+        },
+        "reasoning_source": "llm",
+        "personalised_action": {
+            "action_category": "offer discount",
+            "personalised_action": "Extend the existing 3-month 10% discount offer for an additional 3 months to provide pricing relief and address competitor concerns.",
+            "reasoning_steps": "The customer has expressed price sensitivity by inquiring about competitor pricing and has a medium churn risk. Given the previous billing confusion and the current partial resolution status, further extending the discount will help alleviate concerns, enhance satisfaction, and increase retention chances."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C016",
+                "region_major": "Scotland",
+                "region_local": "Eaton",
+                "plan": "Fiber 150",
+                "monthly_fee": 49,
+                "datetime": "2025-09-20T15:30:00",
+                "description": "Asked about competitor pricing.",
+                "contact_channel_in": "chat",
+                "contact_channel_out": "phone",
+                "resolution_action": "Offered 3-month 10% discount",
+                "resolution_status": "partial",
+                "retention_action_label": "Offer Discount",
+                "scenario_type": "Pricing concern",
+                "tone": "Neutral",
+                "loyalty_level": "Medium",
+                "competitor_threat": "Yes",
+                "satisfaction_level": "Medium",
+                "churn_risk": "Medium"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C016",
+                    "region_major": "Scotland",
+                    "region_local": "Eaton",
+                    "plan": "Fiber 150",
+                    "monthly_fee": 49,
+                    "datetime": "2025-09-11T09:45:00",
+                    "description": "Billing confusion with add-ons.",
+                    "contact_channel_in": "email",
+                    "contact_channel_out": "email",
+                    "resolution_action": "Issued credit and clarified charges",
+                    "resolution_status": "resolved",
+                    "retention_action_label": "Offer Discount",
+                    "scenario_type": "Pricing concern",
+                    "tone": "Frustrated",
+                    "loyalty_level": "Low",
+                    "competitor_threat": "No",
+                    "satisfaction_level": "Medium",
+                    "churn_risk": "Medium"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "C017",
+        "symbolic_evidence": {
+            "scenario_type": "Inquiry",
+            "tone": "Frustrated",
+            "loyalty_level": "Medium",
+            "competitor_threat": "Yes",
+            "satisfaction_level": "Low",
+            "churn_risk": "High"
+        },
+        "bayesian_output": {
+            "predicted_action": "offer discount",
+            "confidence": 0.999,
+            "probabilities": {
+                "no action": 0.0001258653241032096,
+                "offer discount": 0.9992448080553809,
+                "plan downgrade": 0.0001258653241032096,
+                "plan upgrade": 0.0001258653241032096,
+                "proactive check": 0.0001258653241032096,
+                "send apology": 0.0001258653241032096,
+                "technician visit": 0.0001258653241032096
+            }
+        },
+        "reasoning_source": "bayesian",
+        "personalised_action": {
+            "personalised_action": "Send an email offering a 20% discount on the monthly fee for the next 6 months, including a note that their feedback about the service is valued and reiterating your commitment to resolving any ongoing issues.",
+            "reasoning_steps": "The customer has expressed frustration and reported multiple ongoing issues with service speed, indicating low satisfaction. Offering a 20% discount targets their financial concerns while showing appreciation for their loyalty. Since a competitor threat is present, this proactive offer may help mitigate churn risk effectively."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C017",
+                "region_major": "East Midlands",
+                "region_local": "Romsey",
+                "plan": "Fiber 200",
+                "monthly_fee": 52,
+                "datetime": "2025-09-25T10:10:00",
+                "description": "Asked if compensation available.",
+                "contact_channel_in": "email",
+                "contact_channel_out": "email",
+                "resolution_action": "Offered \u00a310 credit",
+                "resolution_status": "partial",
+                "retention_action_label": "Offer Discount",
+                "scenario_type": "Inquiry",
+                "tone": "Frustrated",
+                "loyalty_level": "Medium",
+                "competitor_threat": "Yes",
+                "satisfaction_level": "Low",
+                "churn_risk": "High"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C017",
+                    "region_major": "East Midlands",
+                    "region_local": "Romsey",
+                    "plan": "Fiber 200",
+                    "monthly_fee": 52,
+                    "datetime": "2025-09-12T18:30:00",
+                    "description": "Evening speed drops reported.",
+                    "contact_channel_in": "chat",
+                    "contact_channel_out": "technician_visit",
+                    "resolution_action": "Scheduled line test",
+                    "resolution_status": "partial",
+                    "retention_action_label": "Proactive Check",
+                    "scenario_type": "Technical issue report",
+                    "tone": "Frustrated",
+                    "loyalty_level": "Low",
+                    "competitor_threat": "Yes",
+                    "satisfaction_level": "Low",
+                    "churn_risk": "High"
+                },
+                {
+                    "customer_id": "C017",
+                    "region_major": "East Midlands",
+                    "region_local": "Romsey",
+                    "plan": "Fiber 200",
+                    "monthly_fee": 52,
+                    "datetime": "2025-09-18T19:20:00",
+                    "description": "Followed up about unresolved speed issue.",
+                    "contact_channel_in": "phone",
+                    "contact_channel_out": "phone",
+                    "resolution_action": "Expedited engineer slot",
+                    "resolution_status": "pending",
+                    "retention_action_label": "Technician Visit",
+                    "scenario_type": "Technical issue report",
+                    "tone": "Frustrated",
+                    "loyalty_level": "Medium",
+                    "competitor_threat": "Yes",
+                    "satisfaction_level": "Low",
+                    "churn_risk": "High"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "C018",
+        "symbolic_evidence": {
+            "scenario_type": "Inquiry",
+            "tone": "Neutral",
+            "loyalty_level": "Medium",
+            "competitor_threat": "No",
+            "satisfaction_level": "Medium",
+            "churn_risk": "Medium"
+        },
+        "bayesian_output": {
+            "predicted_action": "no action",
+            "confidence": 0.999,
+            "probabilities": {
+                "no action": 0.9988677108888466,
+                "offer discount": 0.0001887148518588412,
+                "plan downgrade": 0.0001887148518588412,
+                "plan upgrade": 0.0001887148518588412,
+                "proactive check": 0.0001887148518588412,
+                "send apology": 0.0001887148518588412,
+                "technician visit": 0.0001887148518588412
+            }
+        },
+        "reasoning_source": "bayesian",
+        "personalised_action": {
+            "personalised_action": "No action required, just monitor.",
+            "reasoning_steps": "1. The customer has shown medium satisfaction and churn risk, but is currently inquiring about an upgrade which indicates a potential interest in higher plans.\n2. Since the situation is stable without any immediate issues or competitor threats, active intervention may not be necessary at this time.\n3. Monitoring the customer interaction and satisfaction levels in the near future can ensure timely responses to any emerging concerns."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C018",
+                "region_major": "South East England",
+                "region_local": "Ecclesall",
+                "plan": "Fiber 300",
+                "monthly_fee": 62,
+                "datetime": "2025-09-22T09:45:00",
+                "description": "Inquired about pricing for higher plan.",
+                "contact_channel_in": "email",
+                "contact_channel_out": "email",
+                "resolution_action": "Offered upgrade promo",
+                "resolution_status": "resolved",
+                "retention_action_label": "Plan Upgrade",
+                "scenario_type": "Inquiry",
+                "tone": "Neutral",
+                "loyalty_level": "Medium",
+                "competitor_threat": "No",
+                "satisfaction_level": "Medium",
+                "churn_risk": "Medium"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C018",
+                    "region_major": "South East England",
+                    "region_local": "Ecclesall",
+                    "plan": "Fiber 300",
+                    "monthly_fee": 62,
+                    "datetime": "2025-09-10T20:15:00",
+                    "description": "Router instability noted.",
+                    "contact_channel_in": "phone",
+                    "contact_channel_out": "technician_visit",
+                    "resolution_action": "Replaced router",
+                    "resolution_status": "resolved",
+                    "retention_action_label": "Technician Visit",
+                    "scenario_type": "Technical issue report",
+                    "tone": "Neutral",
+                    "loyalty_level": "Low",
+                    "competitor_threat": "No",
+                    "satisfaction_level": "Medium",
+                    "churn_risk": "Medium"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "C019",
+        "symbolic_evidence": {
+            "scenario_type": "Pricing concern",
+            "tone": "Neutral",
+            "loyalty_level": "Medium",
+            "competitor_threat": "Yes",
+            "satisfaction_level": "Medium",
+            "churn_risk": "Medium"
+        },
+        "bayesian_output": {
+            "predicted_action": "offer discount",
+            "confidence": 0.8,
+            "probabilities": {
+                "no action": 7.554581853894387e-05,
+                "offer discount": 0.7996524892347208,
+                "plan downgrade": 0.1999697816725844,
+                "plan upgrade": 7.554581853894387e-05,
+                "proactive check": 7.554581853894387e-05,
+                "send apology": 7.554581853894387e-05,
+                "technician visit": 7.554581853894387e-05
+            }
+        },
+        "reasoning_source": "llm",
+        "personalised_action": {
+            "action_category": "offer discount",
+            "personalised_action": "Offer an additional 3-month, 15% discount on the Basic 50 plan to reinforce retention efforts and counteract competitor threats.",
+            "reasoning_steps": "The customer has expressed concerns about competitor pricing, indicating a risk of churn. Increasing the discount offered to 15% can provide more immediate value, help improve their satisfaction level, and ultimately encourage them to remain with the service despite pricing competition."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C019",
+                "region_major": "Yorkshire and the Humber",
+                "region_local": "Stranmillis",
+                "plan": "Basic 50",
+                "monthly_fee": 34,
+                "datetime": "2025-09-20T15:30:00",
+                "description": "Asked about competitor pricing.",
+                "contact_channel_in": "chat",
+                "contact_channel_out": "phone",
+                "resolution_action": "Offered 3-month 10% discount",
+                "resolution_status": "partial",
+                "retention_action_label": "Offer Discount",
+                "scenario_type": "Pricing concern",
+                "tone": "Neutral",
+                "loyalty_level": "Medium",
+                "competitor_threat": "Yes",
+                "satisfaction_level": "Medium",
+                "churn_risk": "Medium"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C019",
+                    "region_major": "Yorkshire and the Humber",
+                    "region_local": "Stranmillis",
+                    "plan": "Basic 50",
+                    "monthly_fee": 34,
+                    "datetime": "2025-09-11T09:45:00",
+                    "description": "Billing confusion with add-ons.",
+                    "contact_channel_in": "email",
+                    "contact_channel_out": "email",
+                    "resolution_action": "Issued credit and clarified charges",
+                    "resolution_status": "resolved",
+                    "retention_action_label": "Offer Discount",
+                    "scenario_type": "Pricing concern",
+                    "tone": "Neutral",
+                    "loyalty_level": "Low",
+                    "competitor_threat": "No",
+                    "satisfaction_level": "Medium",
+                    "churn_risk": "Medium"
+                }
+            ]
+        }
+    },
+    {
+        "customer_id": "C020",
+        "symbolic_evidence": {
+            "scenario_type": "Inquiry",
+            "tone": "Neutral",
+            "loyalty_level": "Medium",
+            "competitor_threat": "No",
+            "satisfaction_level": "High",
+            "churn_risk": "Low"
+        },
+        "bayesian_output": {
+            "predicted_action": "plan upgrade",
+            "confidence": 0.143,
+            "probabilities": {
+                "no action": 0.14285714285714285,
+                "offer discount": 0.14285714285714285,
+                "plan downgrade": 0.14285714285714285,
+                "plan upgrade": 0.14285714285714285,
+                "proactive check": 0.14285714285714285,
+                "send apology": 0.14285714285714285,
+                "technician visit": 0.14285714285714285
+            }
+        },
+        "reasoning_source": "llm",
+        "personalised_action": {
+            "action_category": "plan upgrade",
+            "personalised_action": "Offer the customer an upgrade to Fiber 200 at a discounted rate for the first three months as they requested static IP services for work.",
+            "reasoning_steps": "The customer is currently content with their service and has expressed a need for a static IP, indicating potential higher usage. As there is a low churn risk and a high satisfaction level, proposing an upgrade aligns with their needs and could deepen their engagement without overwhelming them."
+        },
+        "original_data": {
+            "current_scenario": {
+                "customer_id": "C020",
+                "region_major": "London",
+                "region_local": "Heavitree",
+                "plan": "Fiber 100",
+                "monthly_fee": 46,
+                "datetime": "2025-09-21T11:05:00",
+                "description": "Requested static IP for work.",
+                "contact_channel_in": "phone",
+                "contact_channel_out": "email",
+                "resolution_action": "Provided upgrade info",
+                "resolution_status": "resolved",
+                "retention_action_label": "Plan Upgrade",
+                "scenario_type": "Inquiry",
+                "tone": "Neutral",
+                "loyalty_level": "Medium",
+                "competitor_threat": "No",
+                "satisfaction_level": "High",
+                "churn_risk": "Low"
+            },
+            "past_scenarios": [
+                {
+                    "customer_id": "C020",
+                    "region_major": "London",
+                    "region_local": "Heavitree",
+                    "plan": "Fiber 100",
+                    "monthly_fee": 46,
+                    "datetime": "2025-09-13T12:15:00",
+                    "description": "Happy with service; asked about seasonal promo.",
+                    "contact_channel_in": "email",
+                    "contact_channel_out": "email",
+                    "resolution_action": "Sent promo offer",
+                    "resolution_status": "resolved",
+                    "retention_action_label": "Offer Discount",
+                    "scenario_type": "Inquiry",
+                    "tone": "Appreciative",
+                    "loyalty_level": "High",
+                    "competitor_threat": "No",
+                    "satisfaction_level": "High",
+                    "churn_risk": "Low"
+                }
+            ]
+        }
+    }
+]
